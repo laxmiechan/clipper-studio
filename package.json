@@ -1,0 +1,22 @@
+{
+  "name": "clipper-studio",
+  "version": "0.1.0",
+  "description": "Browser-first experimental video clipper",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/logic.test.js",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2",
+    "@huggingface/transformers": "^3.8.1",
+    "vite": "^7.2.4"
+  }
+}
